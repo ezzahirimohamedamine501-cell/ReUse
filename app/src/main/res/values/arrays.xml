@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : arrays.xml
+ Description : Listes de valeurs des Spinner (catégories, états, âges)
+ Responsable(s) :
+ - EZZAHIRI Mohamed Amine
+-->
+<resources>
+    <string-array name="categories_filter">
+        <item>@string/category_all</item>
+        <item>@string/cat_home</item>
+        <item>@string/cat_fashion</item>
+        <item>@string/cat_leisure</item>
+        <item>@string/cat_hightech</item>
+        <item>@string/cat_books</item>
+        <item>@string/cat_sports</item>
+        <item>@string/cat_toys</item>
+        <item>@string/cat_other</item>
+    </string-array>
+    <string-array name="categories_form">
+        <item>@string/cat_home</item>
+        <item>@string/cat_fashion</item>
+        <item>@string/cat_leisure</item>
+        <item>@string/cat_hightech</item>
+        <item>@string/cat_books</item>
+        <item>@string/cat_sports</item>
+        <item>@string/cat_toys</item>
+        <item>@string/cat_other</item>
+    </string-array>
+    <string-array name="conditions">
+        <item>@string/cond_new</item>
+        <item>@string/cond_very_good</item>
+        <item>@string/cond_good</item>
+        <item>@string/cond_fair</item>
+    </string-array>
+    <string-array name="ages">
+        <item>@string/age_lt1</item>
+        <item>@string/age_1_3</item>
+        <item>@string/age_3_5</item>
+        <item>@string/age_gt5</item>
+    </string-array>
+</resources>

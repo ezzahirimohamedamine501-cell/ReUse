@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : ic_cat_fashion.xml
+ Description : Icône de catégorie (fashion)
+ Responsable(s) :
+ - EZZAHIRI Mohamed Amine
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#4338CA" android:pathData="M16,3 L12,5 L8,3 L2,6 L4,11 L7,10 L7,21 L17,21 L17,10 L20,11 L22,6 Z"/>
+</vector>

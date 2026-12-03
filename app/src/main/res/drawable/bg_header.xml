@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : bg_header.xml
+ Description : Shape : bandeau dégradé des écrans d’accès
+ Responsable(s) :
+ - EZZAHIRI Mohamed Amine
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient android:angle="315" android:startColor="@color/primary_dark" android:endColor="@color/primary_alt"/>
+    <corners android:bottomLeftRadius="32dp" android:bottomRightRadius="32dp"/>
+</shape>

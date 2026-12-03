@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : activity_add_product.xml
+ Description : Interface graphique de publication / modification d’une annonce
+ Responsable(s) :
+ - EZZAHIRI Mohamed Amine
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <LinearLayout android:id="@+id/boxPhoto"
+            android:layout_width="match_parent" android:layout_height="140dp"
+            android:orientation="vertical" android:gravity="center"
+            android:background="@drawable/bg_input" android:clickable="true"
+            android:focusable="true">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp"
+                android:src="@drawable/ic_camera" android:contentDescription="@string/add_photo"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:text="@string/add_photo"
+                android:textColor="@color/primary" android:textStyle="bold"/>
+        </LinearLayout>
+
+        <TextView style="@style/Widget.ReUse.Label" android:text="@string/label_title"/>
+        <EditText android:id="@+id/edtTitle" style="@style/Widget.ReUse.Input"
+            android:inputType="textCapSentences" android:importantForAutofill="no"
+            android:hint="@string/label_title"/>
+
+        <TextView style="@style/Widget.ReUse.Label" android:text="@string/label_description"/>
+        <EditText android:id="@+id/edtDescription" style="@style/Widget.ReUse.Input"
+            android:inputType="textMultiLine|textCapSentences" android:minLines="3"
+            android:gravity="top|start" android:importantForAutofill="no"
+            android:hint="@string/label_description"/>
+
+        <TextView style="@style/Widget.ReUse.Label" android:text="@string/label_category"/>
+        <Spinner android:id="@+id/spinCategory" style="@style/Widget.ReUse.Spinner"/>
+
+        <TextView style="@style/Widget.ReUse.Label" android:text="@string/label_condition"/>
+        <RadioGroup android:id="@+id/rgCondition"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton android:id="@+id/rbNew" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/cond_new"
+                android:textColor="@color/text_primary"/>
+            <RadioButton android:id="@+id/rbVeryGood" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/cond_very_good"
+                android:textColor="@color/text_primary"/>
+            <RadioButton android:id="@+id/rbGood" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/cond_good"
+                android:textColor="@color/text_primary"/>
+            <RadioButton android:id="@+id/rbFair" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/cond_fair"
+                android:textColor="@color/text_primary"/>
+        </RadioGroup>
+
+        <TextView style="@style/Widget.ReUse.Label" android:text="@string/label_price"/>
+        <EditText android:id="@+id/edtPrice" style="@style/Widget.ReUse.Input"
+            android:inputType="numberDecimal" android:importantForAutofill="no"
+            android:hint="@string/label_price"/>
+
+        <CheckBox android:id="@+id/chkNegotiable"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="@string/chk_negotiable"
+            android:textColor="@color/text_primary"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:orientation="horizontal">
+            <Button android:id="@+id/btnEstimate" style="@style/Widget.ReUse.Button.Outline"
+                android:layout_width="0dp" android:layout_weight="1"
+                android:layout_marginEnd="6dp" android:text="@string/btn_estimate"/>
+            <Button android:id="@+id/btnPublish" style="@style/Widget.ReUse.Button"
+                android:layout_width="0dp" android:layout_weight="1"
+                android:layout_marginStart="6dp" android:text="@string/btn_publish"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

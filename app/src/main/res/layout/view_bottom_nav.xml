@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : view_bottom_nav.xml
+ Description : Barre de navigation inférieure réutilisable
+ Responsable(s) :
+ - DAHANI Anas
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:background="@color/surface"
+    android:elevation="8dp">
+
+    <TextView android:id="@+id/navExplore" style="@style/Widget.ReUse.NavItem"
+        android:text="@string/nav_explore" android:drawableTop="@drawable/ic_home"/>
+    <TextView android:id="@+id/navFavorites" style="@style/Widget.ReUse.NavItem"
+        android:text="@string/nav_favorites" android:drawableTop="@drawable/ic_favorite_border"/>
+    <TextView android:id="@+id/navMyListings" style="@style/Widget.ReUse.NavItem"
+        android:text="@string/nav_my_listings" android:drawableTop="@drawable/ic_list"/>
+    <TextView android:id="@+id/navProfile" style="@style/Widget.ReUse.NavItem"
+        android:text="@string/nav_profile" android:drawableTop="@drawable/ic_person_gray"/>
+</LinearLayout>

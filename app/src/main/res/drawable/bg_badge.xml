@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : bg_badge.xml
+ Description : Shape : badge sombre (compteur de photos)
+ Responsable(s) :
+ - EZZAHIRI Mohamed Amine
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/badge_dark"/>
+    <corners android:radius="14dp"/>
+</shape>

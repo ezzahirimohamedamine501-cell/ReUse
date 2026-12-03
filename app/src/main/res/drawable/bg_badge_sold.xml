@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : bg_badge_sold.xml
+ Description : Shape : badge « Vendue »
+ Responsable(s) :
+ - EZZAHIRI Mohamed Amine
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/danger"/>
+    <corners android:radius="8dp"/>
+</shape>

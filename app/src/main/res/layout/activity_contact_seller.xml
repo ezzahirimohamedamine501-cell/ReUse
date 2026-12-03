@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : activity_contact_seller.xml
+ Description : Interface graphique du contact vendeur et du rendez-vous de remise
+ Responsable(s) :
+ - AIT SAYD Saad
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="14dp"
+            android:background="@drawable/bg_card">
+            <TextView android:id="@+id/txtProduct"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_primary" android:textSize="17sp"
+                android:textStyle="bold"/>
+            <TextView android:id="@+id/txtProductPrice"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/primary" android:textSize="18sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/txtSeller"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary" android:textSize="13sp"/>
+        </LinearLayout>
+
+        <TextView style="@style/Widget.ReUse.Label" android:text="@string/contact_message_label"/>
+        <EditText android:id="@+id/edtMessage" style="@style/Widget.ReUse.Input"
+            android:inputType="textMultiLine|textCapSentences" android:minLines="4"
+            android:gravity="top|start" android:importantForAutofill="no"
+            android:hint="@string/contact_message_hint"/>
+
+        <TextView style="@style/Widget.ReUse.Label" android:text="@string/contact_offer_label"/>
+        <EditText android:id="@+id/edtOffer" style="@style/Widget.ReUse.Input"
+            android:inputType="numberDecimal" android:importantForAutofill="no"
+            android:hint="@string/contact_offer_label"/>
+
+        <TextView style="@style/Widget.ReUse.Label" android:text="@string/contact_meeting"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginEnd="6dp"
+                android:orientation="vertical">
+                <Button android:id="@+id/btnDate" style="@style/Widget.ReUse.Button.Outline"
+                    android:text="@string/contact_pick_date"/>
+                <TextView android:id="@+id/txtDate"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:layout_marginTop="4dp"
+                    android:text="@string/contact_not_set" android:textColor="@color/text_primary"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginStart="6dp"
+                android:orientation="vertical">
+                <Button android:id="@+id/btnTime" style="@style/Widget.ReUse.Button.Outline"
+                    android:text="@string/contact_pick_time"/>
+                <TextView android:id="@+id/txtTime"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:layout_marginTop="4dp"
+                    android:text="@string/contact_not_set" android:textColor="@color/text_primary"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <Button android:id="@+id/btnSend" style="@style/Widget.ReUse.Button"
+            android:layout_marginTop="24dp" android:text="@string/contact_send"/>
+    </LinearLayout>
+</ScrollView>

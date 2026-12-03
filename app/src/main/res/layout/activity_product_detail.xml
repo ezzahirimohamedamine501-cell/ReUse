@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : activity_product_detail.xml
+ Description : Interface graphique du détail d’une annonce (FrameLayout + TableLayout)
+ Responsable(s) :
+ - AIT SAYD Saad
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <FrameLayout android:layout_width="match_parent" android:layout_height="230dp">
+            <ImageView android:id="@+id/imgProduct"
+                android:layout_width="match_parent" android:layout_height="match_parent"
+                android:padding="64dp" android:scaleType="fitCenter"
+                android:contentDescription="@string/product_image"/>
+
+            <TextView android:id="@+id/txtPhotoCount"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="bottom|end" android:layout_margin="12dp"
+                android:background="@drawable/bg_badge" android:paddingStart="12dp"
+                android:paddingEnd="12dp" android:paddingTop="4dp" android:paddingBottom="4dp"
+                android:text="@string/detail_photo_count" android:textColor="@color/white"
+                android:textSize="12sp"/>
+
+            <ImageView android:id="@+id/btnFavoriteTop"
+                android:layout_width="44dp" android:layout_height="44dp"
+                android:layout_gravity="top|end" android:layout_margin="12dp"
+                android:padding="10dp" android:background="@drawable/bg_logo_circle"
+                android:contentDescription="@string/menu_add_favorite"/>
+        </FrameLayout>
+
+        <TextView android:id="@+id/txtTitle"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:textColor="@color/text_primary"
+            android:textSize="22sp" android:textStyle="bold"/>
+
+        <TextView android:id="@+id/txtPrice"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/primary" android:textSize="24sp" android:textStyle="bold"/>
+
+        <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:padding="14dp"
+            android:stretchColumns="1" android:background="@drawable/bg_card">
+            <TableRow android:paddingTop="8dp" android:paddingBottom="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/detail_category" android:textColor="@color/text_secondary"
+                    android:textSize="14sp" android:paddingEnd="16dp"/>
+                <TextView android:id="@+id/txtCategory" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                    android:textSize="14sp" android:textStyle="bold" android:gravity="end"/>
+            </TableRow>
+            <TableRow android:paddingTop="8dp" android:paddingBottom="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/detail_condition" android:textColor="@color/text_secondary"
+                    android:textSize="14sp" android:paddingEnd="16dp"/>
+                <TextView android:id="@+id/txtCondition" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                    android:textSize="14sp" android:textStyle="bold" android:gravity="end"/>
+            </TableRow>
+            <TableRow android:paddingTop="8dp" android:paddingBottom="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/detail_negotiable" android:textColor="@color/text_secondary"
+                    android:textSize="14sp" android:paddingEnd="16dp"/>
+                <TextView android:id="@+id/txtNegotiable" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                    android:textSize="14sp" android:textStyle="bold" android:gravity="end"/>
+            </TableRow>
+            <TableRow android:paddingTop="8dp" android:paddingBottom="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/detail_seller" android:textColor="@color/text_secondary"
+                    android:textSize="14sp" android:paddingEnd="16dp"/>
+                <TextView android:id="@+id/txtSellerTable" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                    android:textSize="14sp" android:textStyle="bold" android:gravity="end"/>
+            </TableRow>
+        </TableLayout>
+
+        <TextView style="@style/Widget.ReUse.Label" android:text="@string/detail_description"/>
+        <TextView android:id="@+id/txtDescription"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/text_primary" android:textSize="14sp"
+            android:lineSpacingExtra="3dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:padding="12dp"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:background="@drawable/bg_card">
+
+            <ImageView android:layout_width="44dp" android:layout_height="44dp"
+                android:padding="10dp" android:background="@drawable/bg_circle_light"
+                android:src="@drawable/ic_person" android:contentDescription="@string/detail_seller"/>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginStart="12dp"
+                android:orientation="vertical">
+                <TextView android:id="@+id/txtSellerName"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="15sp"
+                    android:textStyle="bold"/>
+                <TextView android:id="@+id/txtSellerSince"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_secondary" android:textSize="12sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <Button android:id="@+id/btnContact" style="@style/Widget.ReUse.Button"
+            android:layout_marginTop="16dp" android:text="@string/detail_contact"/>
+    </LinearLayout>
+</ScrollView>

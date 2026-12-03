@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : bg_logo_circle.xml
+ Description : Shape : pastille blanche du logo
+ Responsable(s) :
+ - EZZAHIRI Mohamed Amine
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="@color/white"/>
+</shape>

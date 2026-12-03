@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : ic_logo.xml
+ Description : Logo ReUse : flèches de recyclage autour d’une étiquette de prix
+ Responsable(s) :
+ - EZZAHIRI Mohamed Amine
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:pathData="M17.19,33.63 A34,34 0 0,1 78.02,32.04" android:strokeColor="#4338CA" android:strokeWidth="7" android:strokeLineCap="round"/>
+    <path android:pathData="M85.03,26.05 L83.18,41.75 L69.13,34.50 Z" android:fillColor="#4338CA"/>
+    <path android:pathData="M78.81,62.37 A34,34 0 0,1 17.98,63.96" android:strokeColor="#F97316" android:strokeWidth="7" android:strokeLineCap="round"/>
+    <path android:pathData="M10.97,69.95 L12.82,54.25 L26.87,61.50 Z" android:fillColor="#F97316"/>
+    <path android:pathData="M34,37 L52,37 L64,48 L52,59 L34,59 Z" android:fillColor="#4338CA" android:strokeColor="#4338CA" android:strokeWidth="5" android:strokeLineJoin="round"/>
+    <path android:pathData="M41,45 a3,3 0 1,0 0.01,0 Z" android:fillColor="#FFFFFF"/>
+</vector>

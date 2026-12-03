@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : activity_price_estimator.xml
+ Description : Interface graphique de l’estimation intelligente du prix
+ Responsable(s) :
+ - EZZAHIRI Mohamed Amine
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:padding="12dp" android:background="@drawable/bg_chip"
+            android:text="@string/est_intro" android:textColor="@color/primary_dark"
+            android:textSize="14sp"/>
+
+        <TextView style="@style/Widget.ReUse.Label" android:text="@string/label_category"/>
+        <Spinner android:id="@+id/spinCategory" style="@style/Widget.ReUse.Spinner"/>
+
+        <TextView style="@style/Widget.ReUse.Label" android:text="@string/label_condition"/>
+        <Spinner android:id="@+id/spinCondition" style="@style/Widget.ReUse.Spinner"/>
+
+        <TextView style="@style/Widget.ReUse.Label" android:text="@string/est_age"/>
+        <Spinner android:id="@+id/spinAge" style="@style/Widget.ReUse.Spinner"/>
+
+        <TextView style="@style/Widget.ReUse.Label" android:text="@string/est_new_price"/>
+        <EditText android:id="@+id/edtNewPrice" style="@style/Widget.ReUse.Input"
+            android:inputType="numberDecimal" android:importantForAutofill="no"
+            android:hint="@string/est_new_price"/>
+
+        <Button android:id="@+id/btnEstimate" style="@style/Widget.ReUse.Button"
+            android:layout_marginTop="20dp" android:text="@string/btn_estimate"/>
+
+        <LinearLayout android:id="@+id/cardResult"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:padding="20dp"
+            android:orientation="vertical" android:gravity="center_horizontal"
+            android:background="@drawable/bg_price_card" android:visibility="gone">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/est_result_title" android:textColor="@color/primary_dark"
+                android:textSize="15sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/txtSuggested"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:textColor="@color/primary"
+                android:textSize="44sp" android:textStyle="bold"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:gravity="center"
+                android:text="@string/est_result_info" android:textColor="@color/text_secondary"
+                android:textSize="13sp"/>
+            <Button android:id="@+id/btnUsePrice" style="@style/Widget.ReUse.Button.Accent"
+                android:layout_marginTop="16dp" android:text="@string/est_use"/>
+            <Button android:id="@+id/btnModify" style="@style/Widget.ReUse.Button.Outline"
+                android:layout_marginTop="8dp" android:text="@string/est_modify"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

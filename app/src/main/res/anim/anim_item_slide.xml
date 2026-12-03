@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : anim_item_slide.xml
+ Description : Animation d'apparition déroulante (slide-up + fade-in) pour les annonces
+ Responsable(s) :
+ - EZZAHIRI Mohamed Amine
+-->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="350">
+    <translate
+        android:fromYDelta="30%"
+        android:toYDelta="0%"
+        android:interpolator="@android:anim/decelerate_interpolator"/>
+    <alpha
+        android:fromAlpha="0.0"
+        android:toAlpha="1.0"
+        android:interpolator="@android:anim/accelerate_decelerate_interpolator"/>
+</set>

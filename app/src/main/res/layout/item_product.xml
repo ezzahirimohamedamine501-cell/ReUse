@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : ReUse
+ Fichier : item_product.xml
+ Description : Ligne d’une annonce dans les ListView (ArrayAdapter personnalisé)
+ Responsable(s) :
+ - DAHANI Anas
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:paddingStart="16dp" android:paddingEnd="16dp"
+    android:paddingTop="6dp" android:paddingBottom="6dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:padding="10dp" android:background="@drawable/bg_card">
+
+        <ImageView android:id="@+id/imgThumb"
+            android:layout_width="76dp" android:layout_height="76dp"
+            android:padding="20dp" android:scaleType="fitCenter"
+            android:contentDescription="@string/product_image"/>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginStart="12dp"
+            android:orientation="vertical">
+
+            <TextView android:id="@+id/txtTitle"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:maxLines="1" android:ellipsize="end"
+                android:textColor="@color/text_primary" android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <TextView android:id="@+id/txtPrice"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/primary" android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView android:id="@+id/txtMeta"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_chip" android:paddingStart="10dp"
+                    android:paddingEnd="10dp" android:paddingTop="2dp" android:paddingBottom="2dp"
+                    android:textColor="@color/primary_dark" android:textSize="11sp"/>
+
+                <TextView android:id="@+id/txtSold"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp" android:visibility="gone"
+                    android:background="@drawable/bg_badge_sold" android:paddingStart="8dp"
+                    android:paddingEnd="8dp" android:paddingTop="2dp" android:paddingBottom="2dp"
+                    android:text="@string/sold_badge" android:textColor="@color/white"
+                    android:textSize="11sp" android:textStyle="bold"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <ImageView android:id="@+id/btnAction"
+            android:layout_width="44dp" android:layout_height="44dp"
+            android:padding="10dp" android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/action_menu"/>
+    </LinearLayout>
+</LinearLayout>
