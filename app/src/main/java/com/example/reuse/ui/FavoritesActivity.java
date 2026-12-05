@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : FavoritesActivity.java
- * Description : Liste des articles favoris (ouverture et retrait avec mise à jour)
- * Responsable(s) :
- * - AIT SAYD Saad
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : FavoritesActivity.java 
+* Description  : Liste des articles favoris 
+* Responsable(s) : 
+*   - DAHANI Anas 
+*/
+
 package com.example.reuse.ui;
 
 import android.content.Intent;

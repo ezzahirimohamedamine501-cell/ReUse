@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : User.java
- * Description : Modèle : utilisateur de l’application
- * Responsable(s) :
- * - BAHADDOU Idar
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : User.java 
+* Description  : Modèle de données utilisateur 
+* Responsable(s) : 
+*   - BAHADDOU Idar 
+*/
+
 package com.example.reuse.model;
 
 public class User {

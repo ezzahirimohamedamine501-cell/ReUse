@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
- Projet : ReUse
- Fichier : activity_profile.xml
- Description : Interface graphique du profil utilisateur (TableLayout) et déconnexion
- Responsable(s) :
- - EZZAHIRI Mohamed Amine
+<!-- 
+Projet       : ReUse 
+Fichier      : activity_profile.xml 
+Description  : Interface graphique du profil utilisateur 
+Responsable(s) : - EZZAHIRI Mohamed Amine 
 -->
+
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent" android:layout_height="match_parent"
     android:orientation="vertical">

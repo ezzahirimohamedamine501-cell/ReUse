@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
- Projet : ReUse
- Fichier : anim_logo_pulse.xml
- Description : Animation de pulsation subtile pour le logo de l'en-tête
- Responsable(s) :
- - EZZAHIRI Mohamed Amine
+<!-- 
+Projet       : ReUse 
+Fichier      : anim_logo_pulse.xml 
+Description  : Animation de pulsation du logo 
+Responsable(s) : - BAHADDOU Idar 
 -->
+
 <set xmlns:android="http://schemas.android.com/apk/res/android"
     android:interpolator="@android:anim/accelerate_decelerate_interpolator">
     <scale

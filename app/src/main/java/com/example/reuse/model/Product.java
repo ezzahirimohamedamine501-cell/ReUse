@@ -1,10 +1,12 @@
-/*
- * Projet : ReUse
- * Fichier : Product.java
- * Description : Modèle : annonce d’un article d’occasion
- * Responsable(s) :
- * - DAHANI Anas
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : Product.java 
+* Description  : Modèle de données article 
+* Responsable(s) : 
+*   - DAHANI Anas 
+*/
+
+
 package com.example.reuse.model;
 
 public class Product {

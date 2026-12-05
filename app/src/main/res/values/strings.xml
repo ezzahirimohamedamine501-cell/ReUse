@@ -28,7 +28,7 @@
     <string name="login_button">Se connecter</string>
     <string name="login_no_account">Vous n’avez pas de compte ?</string>
     <string name="login_create">Créer un compte</string>
-    <string name="login_demo">Compte démo : amine@reuse.ma / 123456</string>
+    <string name="login_demo">Compte démo : user@reuse.ma / 123456</string>
     <string name="login_error_email">Adresse e-mail invalide</string>
     <string name="login_error_password">5 caractères minimum</string>
     <string name="login_error_credentials">E-mail ou mot de passe incorrect</string>

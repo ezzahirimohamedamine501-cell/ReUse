@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
- Projet : ReUse
- Fichier : activity_price_estimator.xml
- Description : Interface graphique de l’estimation intelligente du prix
- Responsable(s) :
- - EZZAHIRI Mohamed Amine
+<!-- 
+Projet       : ReUse 
+Fichier      : activity_price_estimator.xml 
+Description  : Interface graphique de l'estimateur de prix 
+Responsable(s) : - EZZAHIRI Mohamed Amine 
 -->
+
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent" android:layout_height="match_parent">
 

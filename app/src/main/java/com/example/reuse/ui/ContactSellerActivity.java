@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : ContactSellerActivity.java
- * Description : Contact du vendeur et rendez-vous de remise (DatePickerDialog / TimePickerDialog)
- * Responsable(s) :
- * - AIT SAYD Saad
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : ContactSellerActivity.java 
+* Description  : Formulaire de contact du vendeur 
+* Responsable(s) : 
+*   - AIT SAYD Saad 
+*/
+
 package com.example.reuse.ui;
 
 import android.app.DatePickerDialog;
@@ -43,7 +44,6 @@ public class ContactSellerActivity extends BaseActivity {
         ((TextView) findViewById(R.id.txtSeller)).setText(getString(R.string.contact_seller_label, seller));
 
         final EditText edtMessage = findViewById(R.id.edtMessage);
-        EditText edtOffer = findViewById(R.id.edtOffer);
         Button btnDate = findViewById(R.id.btnDate);
         Button btnTime = findViewById(R.id.btnTime);
         Button btnSend = findViewById(R.id.btnSend);

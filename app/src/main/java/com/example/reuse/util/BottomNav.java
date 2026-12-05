@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : BottomNav.java
- * Description : Utilitaires : navigation de la barre inférieure (Explorer, Favoris, Mes annonces, Profil)
- * Responsable(s) :
- * - DAHANI Anas
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : BottomNav.java 
+* Description  : Utilitaire de navigation inférieure 
+* Responsable(s) : 
+*   - AIT SAYD Saad 
+*/
+
 package com.example.reuse.util;
 
 import android.app.Activity;

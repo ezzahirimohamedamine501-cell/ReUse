@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
- Projet : ReUse
- Fichier : colors.xml
- Description : Couleurs centralisées de l’application (thème indigo / orange)
- Responsable(s) :
- - EZZAHIRI Mohamed Amine
+<!-- 
+Projet       : ReUse 
+Fichier      : colors.xml 
+Description  : Couleurs centralisées de l'application 
+Responsable(s) : - BAHADDOU Idar 
 -->
+
 <resources>
     <color name="primary">#4338CA</color>
     <color name="primary_dark">#312E81</color>

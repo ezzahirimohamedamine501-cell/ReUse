@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
- Projet : ReUse
- Fichier : activity_my_listings.xml
- Description : Interface graphique de la gestion de mes annonces
- Responsable(s) :
- - EZZAHIRI Mohamed Amine
+<!-- 
+Projet       : ReUse 
+Fichier      : activity_my_listings.xml 
+Description  : Interface graphique de la gestion de mes annonces 
+Responsable(s) : - EZZAHIRI Mohamed Amine 
 -->
+
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent" android:layout_height="match_parent"
     android:orientation="vertical">

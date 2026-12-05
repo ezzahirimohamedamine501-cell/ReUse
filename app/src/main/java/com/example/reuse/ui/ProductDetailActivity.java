@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : ProductDetailActivity.java
- * Description : Détail d’une annonce : informations, favoris et contact du vendeur
- * Responsable(s) :
- * - AIT SAYD Saad
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : ProductDetailActivity.java 
+* Description  : Détail d'une annonce 
+* Responsable(s) : 
+*   - AIT SAYD Saad 
+*/
+
 package com.example.reuse.ui;
 
 import android.content.Intent;

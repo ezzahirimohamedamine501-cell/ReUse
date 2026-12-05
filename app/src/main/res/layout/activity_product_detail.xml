@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
- Projet : ReUse
- Fichier : activity_product_detail.xml
- Description : Interface graphique du détail d’une annonce (FrameLayout + TableLayout)
- Responsable(s) :
- - AIT SAYD Saad
+<!-- 
+Projet       : ReUse 
+Fichier      : activity_product_detail.xml 
+Description  : Interface graphique du détail d'une annonce 
+Responsable(s) : - AIT SAYD Saad 
 -->
+
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent" android:layout_height="match_parent">
 

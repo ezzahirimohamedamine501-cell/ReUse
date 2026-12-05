@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
- Projet : ReUse
- Fichier : menu_detail.xml
- Description : Menu d’options du détail d’une annonce
- Responsable(s) :
- - AIT SAYD Saad
+<!-- 
+Projet       : ReUse 
+Fichier      : menu_detail.xml 
+Description  : Menu d'options du détail d'une annonce 
+Responsable(s) : - AIT SAYD Saad 
 -->
+
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
     <item android:id="@+id/action_toggle_favorite" android:title="@string/menu_add_favorite"

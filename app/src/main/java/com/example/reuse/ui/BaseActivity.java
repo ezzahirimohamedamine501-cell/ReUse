@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : BaseActivity.java
- * Description : Activité de base avec logo animé (pulsation) dans l'ActionBar et bouton retour (Up)
- * Responsable(s) :
- * - EZZAHIRI Mohamed Amine
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : BaseActivity.java 
+* Description  : Activité de base et direction artistique 
+* Responsable(s) : 
+*   - BAHADDOU Idar 
+*/
+
 package com.example.reuse.ui;
 
 import android.os.Bundle;

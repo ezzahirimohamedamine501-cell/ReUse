@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
- Projet : ReUse
- Fichier : styles.xml
- Description : Styles réutilisables (champs, boutons, libellés, navigation)
- Responsable(s) :
- - EZZAHIRI Mohamed Amine
+<!-- 
+Projet       : ReUse 
+Fichier      : styles.xml 
+Description  : Styles réutilisables de l'application 
+Responsable(s) : - BAHADDOU Idar 
 -->
+
 <resources>
     <style name="Widget.ReUse.Input" parent="">
         <item name="android:layout_width">match_parent</item>

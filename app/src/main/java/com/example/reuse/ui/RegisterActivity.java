@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : RegisterActivity.java
- * Description : Écran d’inscription : création d’un compte et retour à la connexion
- * Responsable(s) :
- * - BAHADDOU Idar
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : RegisterActivity.java 
+* Description  : Interface de l'écran d'inscription 
+* Responsable(s) : 
+*   - BAHADDOU Idar 
+*/
+
 package com.example.reuse.ui;
 
 import android.content.Intent;
@@ -16,6 +17,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatDelegate;
 
 import com.example.reuse.R;
 import com.example.reuse.data.DataStore;
@@ -26,6 +28,8 @@ public class RegisterActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO);
+        getWindow().setBackgroundDrawable(new android.graphics.drawable.ColorDrawable(android.graphics.Color.parseColor("#F5F6FB")));
         setContentView(R.layout.activity_register);
 
         EditText edtName = findViewById(R.id.edtName);

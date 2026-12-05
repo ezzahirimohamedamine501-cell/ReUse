@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : PriceEstimatorActivity.java
- * Description : Estimation intelligente du prix de vente conseillé
- * Responsable(s) :
- * - EZZAHIRI Mohamed Amine
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : PriceEstimatorActivity.java 
+* Description  : Estimation intelligente du prix 
+* Responsable(s) : 
+*   - EZZAHIRI Mohamed Amine 
+*/
+
 package com.example.reuse.ui;
 
 import android.content.Intent;

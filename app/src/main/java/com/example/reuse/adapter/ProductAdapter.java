@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : ProductAdapter.java
- * Description : Adaptateur (ArrayAdapter) d’affichage des annonces dans les ListView
- * Responsable(s) :
- * - DAHANI Anas
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : ProductAdapter.java 
+* Description  : Adaptateur d'affichage des annonces 
+* Responsable(s) : 
+*   - DAHANI Anas 
+*/
+
 package com.example.reuse.adapter;
 
 import android.content.Context;
@@ -38,7 +39,6 @@ public class ProductAdapter extends ArrayAdapter<Product> {
 
     private final int mode;
     private ActionListener listener;
-    private int lastPosition = -1;
 
     public ProductAdapter(@NonNull Context context, @NonNull List<Product> data, int mode) {
         super(context, 0, data);

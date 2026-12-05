@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
- Projet : ReUse
- Fichier : menu_listing_popup.xml
- Description : PopupMenu des actions sur une annonce
- Responsable(s) :
- - EZZAHIRI Mohamed Amine
+<!-- 
+Projet       : ReUse 
+Fichier      : menu_listing_popup.xml 
+Description  : PopupMenu des actions sur une annonce 
+Responsable(s) : - EZZAHIRI Mohamed Amine 
 -->
+
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:id="@+id/action_edit" android:title="@string/action_edit"/>
     <item android:id="@+id/action_sold" android:title="@string/action_sold"/>

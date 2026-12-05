@@ -1,11 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : DataStore.java
- * Description : Données fictives en mémoire (utilisateurs, annonces, favoris)
- * Responsable(s) :
- * - DAHANI Anas
- * - BAHADDOU Idar
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : DataStore.java 
+* Description  : Données fictives en mémoire 
+* Responsable(s) : 
+*   - DAHANI Anas 
+*/
+
 package com.example.reuse.data;
 
 import com.example.reuse.R;
@@ -37,7 +37,7 @@ public class DataStore {
     }
 
     private DataStore() {
-        users.add(new User("Amine", "amine@reuse.ma", "123456", "Marrakech"));
+        users.add(new User("Utilisateur", "user@reuse.ma", "123456", "Rabat"));
         users.add(new User("Camille D.", "camille@reuse.ma", "123456", "Casablanca"));
 
         products.add(new Product(1, "Fauteuil vintage", 80, "Bon état", "Maison",

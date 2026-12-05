@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : ProfileActivity.java
- * Description : Profil utilisateur : modification des informations et déconnexion (AlertDialog)
- * Responsable(s) :
- * - EZZAHIRI Mohamed Amine
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : ProfileActivity.java 
+* Description  : Profil utilisateur et déconnexion 
+* Responsable(s) : 
+*   - EZZAHIRI Mohamed Amine 
+*/
+
 package com.example.reuse.ui;
 
 import android.content.Intent;

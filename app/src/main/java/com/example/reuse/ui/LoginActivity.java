@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : LoginActivity.java
- * Description : Écran de connexion : vérification des champs et accès à l’application
- * Responsable(s) :
- * - BAHADDOU Idar
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : LoginActivity.java 
+* Description  : Interface de l'écran de connexion 
+* Responsable(s) : 
+*   - BAHADDOU Idar 
+*/
+
 package com.example.reuse.ui;
 
 import android.content.Intent;
@@ -16,6 +17,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatDelegate;
 
 import com.example.reuse.R;
 import com.example.reuse.data.DataStore;
@@ -28,6 +30,8 @@ public class LoginActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO);
+        getWindow().setBackgroundDrawable(new android.graphics.drawable.ColorDrawable(android.graphics.Color.parseColor("#F5F6FB")));
         setContentView(R.layout.activity_login);
 
         edtEmail = findViewById(R.id.edtEmail);

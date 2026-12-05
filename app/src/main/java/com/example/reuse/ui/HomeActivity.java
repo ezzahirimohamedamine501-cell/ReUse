@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : HomeActivity.java
- * Description : Catalogue des annonces : recherche, filtre, menu d’options et cycle de vie
- * Responsable(s) :
- * - DAHANI Anas
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : HomeActivity.java 
+* Description  : Catalogue et écran d'accueil 
+* Responsable(s) : 
+*   - DAHANI Anas 
+*/
+
 package com.example.reuse.ui;
 
 import android.content.Intent;

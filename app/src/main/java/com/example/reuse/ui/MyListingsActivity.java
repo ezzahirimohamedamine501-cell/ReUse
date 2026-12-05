@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : MyListingsActivity.java
- * Description : Gestion de mes annonces : PopupMenu, modification, vente, suppression (AlertDialog)
- * Responsable(s) :
- * - EZZAHIRI Mohamed Amine
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : MyListingsActivity.java 
+* Description  : Gestion de mes annonces 
+* Responsable(s) : 
+*   - EZZAHIRI Mohamed Amine 
+*/
+
 package com.example.reuse.ui;
 
 import android.content.Intent;

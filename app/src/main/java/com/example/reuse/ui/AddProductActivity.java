@@ -1,10 +1,11 @@
-/*
- * Projet : ReUse
- * Fichier : AddProductActivity.java
- * Description : Formulaire de publication / modification d’une annonce
- * Responsable(s) :
- * - EZZAHIRI Mohamed Amine
- */
+/* 
+* Projet       : ReUse 
+* Fichier      : AddProductActivity.java 
+* Description  : Formulaire de publication et modification d'une annonce 
+* Responsable(s) : 
+*   - EZZAHIRI Mohamed Amine 
+*/
+
 package com.example.reuse.ui;
 
 import android.content.Intent;
